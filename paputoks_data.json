@@ -192,6 +192,26 @@
         "5 COLOR LUSIS": 2
       },
       "paid": false
+    },
+    {
+      "group": "BACOOR",
+      "customer": "CARLO",
+      "items": {
+        "BATTERY FOUNTAIN": 1,
+        "ROMAN C LUSIS": 3,
+        "5 COLOR LUSIS": 3
+      },
+      "paid": false
+    },
+    {
+      "group": "BACOOR",
+      "customer": "TITA ANGEL",
+      "items": {
+        "PRINGLE FOUNTAIN": 3,
+        "BATTERY FOUNTAIN": 2,
+        "5 COLOR LUSIS": 2
+      },
+      "paid": true
     }
   ]
 }
