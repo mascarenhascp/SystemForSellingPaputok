@@ -66,9 +66,9 @@
     ],
     [
       "5 COLOR LUSIS",
-      400,
+      400.0,
       "",
-      100,
+      100.0,
       "",
       ""
     ],
@@ -98,9 +98,9 @@
     ],
     [
       "3 STAR",
-      600,
+      600.0,
       "",
-      225,
+      225.0,
       "",
       ""
     ],
@@ -138,7 +138,9 @@
         "WHISKEY FOUNTAIN": 1,
         "PRINGLE FOUNTAIN": 1,
         "BATTERY FOUNTAIN": 1
-      }
+      },
+      "date": "",
+      "note": ""
     },
     {
       "group": "DASMA",
@@ -146,7 +148,9 @@
       "paid": false,
       "items": {
         "PRINGLE FOUNTAIN": 2
-      }
+      },
+      "date": "",
+      "note": ""
     },
     {
       "group": "BACOOR",
@@ -157,7 +161,9 @@
         "ROMAN C LUSIS": 1,
         "5 COLOR LUSIS": 1
       },
-      "paid": true
+      "paid": true,
+      "date": "",
+      "note": ""
     },
     {
       "group": "BACOOR",
@@ -169,7 +175,9 @@
         "BATIBOT MEDIUM": 5,
         "KWITIS": 1
       },
-      "paid": true
+      "paid": true,
+      "date": "",
+      "note": ""
     },
     {
       "group": "BACOOR",
@@ -179,7 +187,9 @@
         "ROMAN C LUSIS": 3,
         "5 COLOR LUSIS": 3,
         "BATTERY FOUNTAIN": 1
-      }
+      },
+      "date": "",
+      "note": ""
     },
     {
       "group": "BACOOR",
@@ -191,7 +201,9 @@
         "ROMAN C LUSIS": 1,
         "5 COLOR LUSIS": 2
       },
-      "paid": false
+      "paid": false,
+      "date": "",
+      "note": ""
     },
     {
       "group": "BACOOR",
@@ -201,7 +213,9 @@
         "ROMAN C LUSIS": 3,
         "5 COLOR LUSIS": 3
       },
-      "paid": false
+      "paid": false,
+      "date": "",
+      "note": ""
     },
     {
       "group": "BACOOR",
@@ -211,7 +225,23 @@
         "BATTERY FOUNTAIN": 2,
         "5 COLOR LUSIS": 2
       },
-      "paid": true
+      "paid": true,
+      "date": "",
+      "note": ""
     }
-  ]
+  ],
+  "accounting": {
+    "expenses": [
+      [
+        "PRODUCT COST",
+        10085
+      ],
+      [
+        "GAS",
+        1500
+      ]
+    ],
+    "projected": 24700,
+    "shareholders": 4
+  }
 }
