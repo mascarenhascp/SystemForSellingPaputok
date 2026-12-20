@@ -1,0 +1,257 @@
+{
+  "products": [
+    [
+      "WHISKEY FOUNTAIN",
+      1425.0,
+      "",
+      185.0,
+      "",
+      ""
+    ],
+    [
+      "TUBE FOUNTAIN",
+      900.0,
+      "SOLD OUT",
+      355.0,
+      "",
+      ""
+    ],
+    [
+      "PRINGLE FOUNTAIN",
+      1200,
+      "",
+      245,
+      "",
+      ""
+    ],
+    [
+      "BATTERY FOUNTAIN",
+      1100,
+      "",
+      255,
+      "",
+      ""
+    ],
+    [
+      "BATIBOT SMALL",
+      300.0,
+      "20",
+      25.0,
+      "",
+      ""
+    ],
+    [
+      "BATIBOT MEDIUM",
+      0,
+      "",
+      65,
+      "",
+      ""
+    ],
+    [
+      "HAPPY FLOWER",
+      500,
+      "",
+      150,
+      "BUNDLE",
+      ""
+    ],
+    [
+      "ROMAN C LUSIS",
+      450.0,
+      "",
+      165.0,
+      "BUNDLE",
+      ""
+    ],
+    [
+      "5 COLOR LUSIS",
+      400.0,
+      "",
+      100.0,
+      "",
+      ""
+    ],
+    [
+      "HIGAD",
+      600,
+      "",
+      235,
+      "",
+      ""
+    ],
+    [
+      "PICCOLO",
+      0.0,
+      "",
+      95.0,
+      "",
+      ""
+    ],
+    [
+      "SINTURON 300 ROUNDS",
+      300,
+      "",
+      550,
+      "",
+      ""
+    ],
+    [
+      "3 STAR",
+      600.0,
+      "",
+      225.0,
+      "",
+      ""
+    ],
+    [
+      "WHISTLE BOMB 1",
+      0,
+      "",
+      35,
+      "",
+      ""
+    ],
+    [
+      "WHISTLE BOMB 10",
+      1500.0,
+      "",
+      300.0,
+      "",
+      ""
+    ],
+    [
+      "KWITIS",
+      0.0,
+      "SOLD OUT",
+      1500.0,
+      "",
+      ""
+    ]
+  ],
+  "orders": [
+    {
+      "group": "DASMA",
+      "customer": "BOSS DENNIS",
+      "paid": false,
+      "items": {
+        "WHISKEY FOUNTAIN": 1,
+        "PRINGLE FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1
+      },
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "DASMA",
+      "customer": "KUYA DAR",
+      "paid": false,
+      "items": {
+        "PRINGLE FOUNTAIN": 2
+      },
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "DADAY",
+      "items": {
+        "TUBE FOUNTAIN": 2,
+        "BATTERY FOUNTAIN": 1,
+        "ROMAN C LUSIS": 1,
+        "5 COLOR LUSIS": 1
+      },
+      "paid": true,
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "idol 1",
+      "items": {
+        "TUBE FOUNTAIN": 3,
+        "PRINGLE FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 2,
+        "BATIBOT MEDIUM": 5,
+        "KWITIS": 1
+      },
+      "paid": true,
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "idol 2",
+      "paid": false,
+      "items": {
+        "ROMAN C LUSIS": 3,
+        "5 COLOR LUSIS": 3,
+        "BATTERY FOUNTAIN": 1
+      },
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "TITA MARICAR",
+      "items": {
+        "PRINGLE FOUNTAIN": 1,
+        "BATIBOT MEDIUM": 5,
+        "ROMAN C LUSIS": 1,
+        "5 COLOR LUSIS": 2
+      },
+      "paid": true,
+      "date": "2026-12-20",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "CARLO",
+      "items": {
+        "BATTERY FOUNTAIN": 1,
+        "ROMAN C LUSIS": 3,
+        "5 COLOR LUSIS": 3
+      },
+      "paid": false,
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "TITA ANGEL",
+      "items": {
+        "PRINGLE FOUNTAIN": 3,
+        "BATTERY FOUNTAIN": 2,
+        "5 COLOR LUSIS": 2
+      },
+      "paid": true,
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "JUSTINE",
+      "items": {
+        "5 COLOR LUSIS": 1,
+        "PICCOLO": 2
+      },
+      "paid": false,
+      "date": "2026-12-20",
+      "note": ""
+    }
+  ],
+  "accounting": {
+    "expenses": [
+      [
+        "PRODUCT COST",
+        10085
+      ],
+      [
+        "GAS",
+        1500
+      ]
+    ],
+    "projected": 24700,
+    "shareholders": 4
+  }
+}
