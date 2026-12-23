@@ -1,0 +1,328 @@
+{
+  "products": [
+    [
+      "WHISKEY FOUNTAIN",
+      1425.0,
+      "15",
+      185.0,
+      "",
+      "958086417_1108735485530229_4345995787006900603_n.jpg"
+    ],
+    [
+      "TUBE FOUNTAIN",
+      900.0,
+      "SOLD OUT",
+      355.0,
+      "",
+      ""
+    ],
+    [
+      "PRINGLE FOUNTAIN",
+      1200.0,
+      "10",
+      245.0,
+      "",
+      ""
+    ],
+    [
+      "BATTERY FOUNTAIN",
+      1100.0,
+      "10",
+      255.0,
+      "",
+      "958086522_2050185705672808_8034095487718494233_n.jpg"
+    ],
+    [
+      "BATIBOT SMALL",
+      300.0,
+      "20",
+      25.0,
+      "",
+      "smallbatibot.jpg"
+    ],
+    [
+      "BATIBOT MEDIUM",
+      500.0,
+      "25",
+      65.0,
+      "",
+      ""
+    ],
+    [
+      "HAPPY FLOWER",
+      500.0,
+      "5",
+      150.0,
+      "BUNDLE",
+      "958205903_1198429522967992_3240248644830345870_n.jpg"
+    ],
+    [
+      "ROMAN C LUSIS",
+      450.0,
+      "5",
+      165.0,
+      "BUNDLE",
+      "957927401_1679302273549519_4207300750273139757_n.jpg"
+    ],
+    [
+      "5 COLOR LUSIS",
+      400.0,
+      "10",
+      100.0,
+      "",
+      "958279407_1692842849201625_6358062734779414556_n.jpg"
+    ],
+    [
+      "HIGAD",
+      600.0,
+      "5",
+      235.0,
+      "",
+      "958084644_1166567406158495_7260882721003519876_n.jpg"
+    ],
+    [
+      "PICCOLO",
+      500.0,
+      "10",
+      90.0,
+      "",
+      "957928066_2078785936120093_1489543522573982814_n.jpg"
+    ],
+    [
+      "SINTURON 300 ROUNDS",
+      300.0,
+      "1",
+      550.0,
+      "",
+      "958278757_1650077463533777_3358167916976462857_n.jpg"
+    ],
+    [
+      "3 STAR",
+      600.0,
+      "",
+      225.0,
+      "",
+      "955320970_2541968552996481_1127075629832199520_n.jpg"
+    ],
+    [
+      "WHISTLE BOMB 1",
+      1500.0,
+      "10",
+      35.0,
+      "",
+      "957927440_3043441842683040_5992522753551326864_n.jpg"
+    ],
+    [
+      "WHISTLE BOMB 10",
+      0.0,
+      "",
+      200.0,
+      "",
+      "957927440_3043441842683040_5992522753551326864_n_1.jpg"
+    ],
+    [
+      "KWITIS",
+      800.0,
+      "100",
+      15.0,
+      "",
+      "958206219_1668583798082651_7780709295384621662_n.jpg"
+    ]
+  ],
+  "orders": [
+    {
+      "group": "DASMA",
+      "customer": "BOSS DENNIS",
+      "paid": false,
+      "items": {
+        "WHISKEY FOUNTAIN": 1,
+        "PRINGLE FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1
+      },
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "DASMA",
+      "customer": "KUYA DAR",
+      "paid": false,
+      "items": {
+        "PRINGLE FOUNTAIN": 2
+      },
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "DADAY",
+      "items": {
+        "TUBE FOUNTAIN": 2,
+        "BATTERY FOUNTAIN": 1,
+        "ROMAN C LUSIS": 1,
+        "5 COLOR LUSIS": 1
+      },
+      "paid": true,
+      "date": "2026-12-20",
+      "note": "1310 talaga yung total niya bago kami magbaba ng presyo"
+    },
+    {
+      "group": "BACOOR",
+      "customer": "TITA MARICAR",
+      "items": {
+        "PRINGLE FOUNTAIN": 1,
+        "BATIBOT MEDIUM": 5,
+        "ROMAN C LUSIS": 1,
+        "5 COLOR LUSIS": 2
+      },
+      "paid": true,
+      "date": "2026-12-20",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "CARLO",
+      "items": {
+        "BATTERY FOUNTAIN": 1,
+        "ROMAN C LUSIS": 3,
+        "5 COLOR LUSIS": 3
+      },
+      "paid": false,
+      "date": "2026-12-20",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "TITA ANGEL",
+      "items": {
+        "PRINGLE FOUNTAIN": 3,
+        "BATTERY FOUNTAIN": 2,
+        "5 COLOR LUSIS": 2
+      },
+      "paid": true,
+      "date": "",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "JUSTINE",
+      "items": {
+        "5 COLOR LUSIS": 2,
+        "PICCOLO": 3
+      },
+      "paid": true,
+      "date": "2026-12-20",
+      "note": "+15 pesos kasi 95 yung piccolo nabenta"
+    },
+    {
+      "group": "BACOOR",
+      "customer": "KWITIS BUYER",
+      "items": {
+        "KWITIS": 100
+      },
+      "paid": true,
+      "date": "2026-12-20",
+      "note": ""
+    },
+    {
+      "group": "PANAPAAM",
+      "customer": "SOP1",
+      "items": {
+        "PRINGLE FOUNTAIN": 1,
+        "BATIBOT MEDIUM": 1,
+        "HAPPY FLOWER": 1,
+        "SINTURON 300 ROUNDS": 1,
+        "3 STAR": 1,
+        "WHISTLE BOMB 10": 1
+      },
+      "paid": true,
+      "date": "2026-12-20",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "KEANNE ROA",
+      "items": {
+        "HAPPY FLOWER": 1
+      },
+      "paid": true,
+      "date": "2026-12-21",
+      "note": "GCASH"
+    },
+    {
+      "group": "BANALO",
+      "customer": "BANALO",
+      "items": {
+        "TUBE FOUNTAIN": 1,
+        "PRINGLE FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1,
+        "BATIBOT SMALL": 1,
+        "BATIBOT MEDIUM": 2
+      },
+      "paid": true,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "LAS PINAS",
+      "customer": "Boss Joffrey",
+      "items": {
+        "TUBE FOUNTAIN": 2,
+        "BATTERY FOUNTAIN": 6,
+        "ROMAN C LUSIS": 5,
+        "5 COLOR LUSIS": 5
+      },
+      "paid": false,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "SAMPALUKAN",
+      "customer": "Sampalukan",
+      "items": {
+        "TUBE FOUNTAIN": 2,
+        "BATTERY FOUNTAIN": 1,
+        "BATIBOT SMALL": 2
+      },
+      "paid": false,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "BANALO",
+      "customer": "Ate Rosette",
+      "items": {
+        "WHISKEY FOUNTAIN": 1,
+        "TUBE FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1
+      },
+      "paid": false,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "Clint",
+      "items": {
+        "WHISKEY FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1
+      },
+      "paid": false,
+      "date": "2026-12-22",
+      "note": ""
+    }
+  ],
+  "accounting": {
+    "expenses": [
+      [
+        "PRODUCT COST",
+        10085
+      ],
+      [
+        "GAS",
+        1500
+      ]
+    ],
+    "projected": 24700,
+    "shareholders": 4
+  }
+}

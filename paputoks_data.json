@@ -116,7 +116,7 @@
       "WHISTLE BOMB 10",
       0.0,
       "",
-      300.0,
+      200.0,
       "",
       "957927440_3043441842683040_5992522753551326864_n_1.jpg"
     ],
@@ -133,13 +133,14 @@
     {
       "group": "DASMA",
       "customer": "BOSS DENNIS",
-      "paid": false,
       "items": {
         "WHISKEY FOUNTAIN": 1,
         "PRINGLE FOUNTAIN": 1,
-        "BATTERY FOUNTAIN": 1
+        "BATTERY FOUNTAIN": 1,
+        "HAPPY FLOWER": 2
       },
-      "date": "",
+      "paid": true,
+      "date": "2026-12-23",
       "note": ""
     },
     {
@@ -224,16 +225,101 @@
       "note": ""
     },
     {
-      "group": "BACOOR",
+      "group": "PANAPAAM",
       "customer": "SOP1",
       "items": {
-        "TUBE FOUNTAIN": 3,
         "PRINGLE FOUNTAIN": 1,
-        "BATTERY FOUNTAIN": 2,
-        "BATIBOT MEDIUM": 5
+        "BATIBOT MEDIUM": 1,
+        "HAPPY FLOWER": 1,
+        "SINTURON 300 ROUNDS": 1,
+        "3 STAR": 1,
+        "WHISTLE BOMB 10": 1
+      },
+      "paid": true,
+      "date": "2026-12-20",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "KEANNE ROA",
+      "items": {
+        "HAPPY FLOWER": 1
+      },
+      "paid": true,
+      "date": "2026-12-21",
+      "note": "GCASH"
+    },
+    {
+      "group": "BANALO",
+      "customer": "BANALO",
+      "items": {
+        "TUBE FOUNTAIN": 1,
+        "PRINGLE FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1,
+        "BATIBOT SMALL": 1,
+        "BATIBOT MEDIUM": 2
+      },
+      "paid": true,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "LAS PINAS",
+      "customer": "Boss Joffrey",
+      "items": {
+        "TUBE FOUNTAIN": 2,
+        "BATTERY FOUNTAIN": 6,
+        "ROMAN C LUSIS": 5,
+        "5 COLOR LUSIS": 5
       },
       "paid": false,
-      "date": "2026-12-20",
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "SAMPALUKAN",
+      "customer": "Sampalukan",
+      "items": {
+        "TUBE FOUNTAIN": 2,
+        "BATTERY FOUNTAIN": 1,
+        "BATIBOT SMALL": 2
+      },
+      "paid": false,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "BANALO",
+      "customer": "Ate Rosette",
+      "items": {
+        "WHISKEY FOUNTAIN": 1,
+        "TUBE FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1
+      },
+      "paid": false,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "BACOOR",
+      "customer": "Clint",
+      "items": {
+        "WHISKEY FOUNTAIN": 1,
+        "BATTERY FOUNTAIN": 1
+      },
+      "paid": false,
+      "date": "2026-12-22",
+      "note": ""
+    },
+    {
+      "group": "DASMA",
+      "customer": "BOSS CHOLO",
+      "items": {
+        "PRINGLE FOUNTAIN": 1,
+        "5 COLOR LUSIS": 2
+      },
+      "paid": false,
+      "date": "2026-12-23",
       "note": ""
     }
   ],
